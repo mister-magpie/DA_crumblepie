@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-12-01",
   "calls": [
     {
       "id": "vr-2026-rch",
@@ -165,10 +165,10 @@
         "postdoc",
         "Japan"
       ],
-      "status": "open",
+      "status": "closed",
       "source": "agent",
       "added": "2026-11-13",
-      "notes": "Opening date not shown on the SSF listing. Deadline 30 Nov 2026 00:00 from the listing."
+      "notes": "Deadline 30 Nov 2026 00:00 per the call page."
     },
     {
       "id": "ssf-2026-adjunct-professor-lecturer",
@@ -197,16 +197,16 @@
       "programme": "WASP International Postdoctoral Scholarships",
       "url": "https://wasp-sweden.org/calls/wasp-international-postdoctoral-scholarships-7/",
       "opens": "",
-      "deadline": "2026-11-16",
+      "deadline": "2026-11-17",
       "budget": "",
       "topics": [
         "AI",
         "postdoc"
       ],
-      "status": "open",
+      "status": "closed",
       "source": "agent",
       "added": "2026-11-13",
-      "notes": "Opening date not shown on the WASP listing. Application deadline 16 Nov 2026 from the listing."
+      "notes": "Deadline 17 Nov 2026 13:00 per the call page (corrected from 16 Nov)."
     },
     {
       "id": "wasp-2026-strategic-workshop",
@@ -222,7 +222,7 @@
         "AI",
         "workshop"
       ],
-      "status": "open",
+      "status": "closed",
       "source": "agent",
       "added": "2026-11-13",
       "notes": "Opening date not shown on the WASP listing. Application deadline 23 Nov 2026 from the listing."
@@ -241,7 +241,7 @@
         "AI",
         "summer school"
       ],
-      "status": "open",
+      "status": "closed",
       "source": "agent",
       "added": "2026-11-13",
       "notes": "Opening date not shown on the WASP listing. Application deadline 25 Nov 2026 from the listing."
@@ -279,7 +279,7 @@
         "doctoral programme",
         "MSCA COFUND"
       ],
-      "status": "open",
+      "status": "closed",
       "source": "agent",
       "added": "2026-11-13",
       "notes": "Application period 10 Sep - 16 Nov 2026 per the call page (no time of day shown)."
@@ -297,7 +297,7 @@
       "topics": [
         "senior lecturer position"
       ],
-      "status": "open",
+      "status": "closed",
       "source": "agent",
       "added": "2026-11-13",
       "notes": "Opening date not shown on the KK-stiftelsen listing. Deadline 24 Nov 2026 15:00 from the listing."
@@ -315,7 +315,7 @@
       "topics": [
         "early academic career"
       ],
-      "status": "open",
+      "status": "closed",
       "source": "agent",
       "added": "2026-11-13",
       "notes": "Opening date not shown on the KK-stiftelsen listing. Deadline 25 Nov 2026 15:00 from the listing."
@@ -333,7 +333,7 @@
       "topics": [
         "research projects"
       ],
-      "status": "open",
+      "status": "closed",
       "source": "agent",
       "added": "2026-11-13",
       "notes": "Opening date not shown on the KK-stiftelsen listing. Deadline 26 Nov 2026 15:00 from the listing."
@@ -411,166 +411,248 @@
       "notes": "Opening date not shown on the KK-stiftelsen listing. Deadline 9 Feb 2027 15:00 from the listing."
     },
     {
-      "id": "HORIZON-JU-EUROHPC-2026-NAPT-11-01",
-      "title": "Neutral-Atom Platform Technologies",
-      "funder": "European Commission",
-      "region": "EU",
-      "programme": "Horizon Europe, Joint Undertakings",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-NAPT-11-01",
-      "opens": "2026-08-13",
+      "id": "energimyndigheten-2026-driving-urban-transitions-5",
+      "title": "Driving urban transitions: hållbar urban omställning inom europeiskt partnerskap",
+      "funder": "Energimyndigheten",
+      "region": "SE",
+      "programme": "Driving Urban Transitions partnership, call 5 (Horizon Europe co-funded)",
+      "url": "https://www.energimyndigheten.se/utlysningar/driving-urban-transitions-hallbar-urban-omstallning-inom-europeiskt-partnerskap/",
+      "opens": "2026-09-01",
+      "deadline": "2026-11-17",
+      "budget": "Cirka 53 miljoner kronor (total)",
+      "topics": [
+        "urban transitions",
+        "sustainability"
+      ],
+      "status": "closed",
+      "source": "agent",
+      "added": "2026-11-16",
+      "notes": "Step 1 deadline 17 Nov 2026 13:00 CET; full application due 15 Apr 2027 13:00 CET. Requires at least 3 partners from 3 countries."
+    },
+    {
+      "id": "energimyndigheten-2026-effektiv-energianvandning-bebyggelsen",
+      "title": "Effektiv energianvändning i bebyggelsen för ett hållbart energisystem",
+      "funder": "Energimyndigheten",
+      "region": "SE",
+      "programme": "Energy research and innovation",
+      "url": "https://www.energimyndigheten.se/utlysningar/effektiv-energianvandning-i-bebyggelsen-for-ett-hallbart-energisystem/",
+      "opens": "",
+      "deadline": "2026-11-18",
+      "budget": "Cirka 100 miljoner kronor",
+      "topics": [
+        "energy efficiency",
+        "buildings"
+      ],
+      "status": "closed",
+      "source": "agent",
+      "added": "2026-11-16",
+      "notes": "Opening date not on the call page. Deadline 18 Nov 2026 23:59. Companies, public bodies, universities and research institutes may apply."
+    },
+    {
+      "id": "energimyndigheten-2026-forestpathways",
+      "title": "FORESTPathways – internationell utlysning för skogssektorn",
+      "funder": "Energimyndigheten",
+      "region": "SE",
+      "programme": "FORESTPathways (joint international call, with Formas and Vinnova)",
+      "url": "https://www.energimyndigheten.se/utlysningar/forestpathways--internationell-utlysning-for-skogssektorn/",
+      "opens": "",
+      "deadline": "2026-12-02",
+      "budget": "5,2 miljoner euro combined; Swedish applicants up to 300 000 EUR (400 000 EUR if Swedish-coordinated)",
+      "topics": [
+        "forest sector",
+        "international research"
+      ],
+      "status": "open",
+      "source": "agent",
+      "added": "2026-11-16",
+      "notes": "Call page says the first call opens in autumn 2026 (no exact date). Deadline 2 Dec 2026 13:00. Needs at least 3 partners from 3 countries."
+    },
+    {
+      "id": "kaw-2026-wallenberg-ntu-postdoctoral-fellowships",
+      "title": "The Wallenberg Foundation Postdoctoral Fellowships at Nanyang Technological University Singapore",
+      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
+      "region": "SE",
+      "programme": "Postdoctoral fellowships abroad",
+      "url": "https://kaw.wallenberg.org/utlysningar/wallenberg-foundation-postdoctoral-fellowships-nanyang-technological-university",
+      "opens": "2026-10-16",
       "deadline": "2026-11-17",
       "budget": "",
       "topics": [
-        "JU",
-        "Neutral-Atom Platform Technologies"
+        "postdoc"
       ],
-      "status": "open",
-      "source": "api",
-      "added": "2026-11-13"
+      "status": "closed",
+      "source": "agent",
+      "added": "2026-11-16",
+      "notes": "Call page: application period starts 16 Oct 2026; last day 17 Nov 2026 (13:00 shown)."
     },
     {
-      "id": "HORIZON-JU-EUROHPC-2026-NQKD-12-01",
-      "title": "Next-Generation QKD Systems",
-      "funder": "European Commission",
-      "region": "EU",
-      "programme": "Horizon Europe, Joint Undertakings",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-NQKD-12-01",
-      "opens": "2026-08-13",
+      "id": "kaw-2026-wallenberg-mit-broad-postdoctoral-scholarship",
+      "title": "The Wallenberg Foundation Scholarship Program for Postdoctoral studies at Massachusetts Institute of Technology and Broad Institute",
+      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
+      "region": "SE",
+      "programme": "Postdoctoral scholarships abroad",
+      "url": "https://kaw.wallenberg.org/utlysningar/wallenberg-foundation-scholarship-program-postdoctoral-studies-massachusetts-institute",
+      "opens": "2026-10-16",
       "deadline": "2026-11-17",
       "budget": "",
       "topics": [
-        "JU",
-        "Next-Generation QKD Systems"
+        "postdoc"
       ],
-      "status": "open",
-      "source": "api",
-      "added": "2026-11-13"
+      "status": "closed",
+      "source": "agent",
+      "added": "2026-11-16",
+      "notes": "Call page: application period starts 16 Oct 2026; last day 17 Nov 2026 (13:00 shown)."
     },
     {
-      "id": "HORIZON-JU-EUROHPC-2026-QEXP-14-01",
-      "title": "Quantum Experimental Pilot Lines for Quantum Technologies",
-      "funder": "European Commission",
-      "region": "EU",
-      "programme": "Horizon Europe, Joint Undertakings",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-QEXP-14-01",
-      "opens": "2026-08-13",
+      "id": "kaw-2026-wallenberg-bienenstock-stanford-postdoctoral",
+      "title": "The Wallenberg – Bienenstock Postdoctoral Fellowship Program at Stanford, USA",
+      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
+      "region": "SE",
+      "programme": "Postdoctoral fellowships abroad",
+      "url": "https://kaw.wallenberg.org/utlysningar/wallenberg-bienenstock-postdoctoral-fellowship-program-stanford-usa",
+      "opens": "2026-10-16",
       "deadline": "2026-11-17",
       "budget": "",
       "topics": [
-        "JU",
-        "Quantum Experimental Pilot Lines for Quantum Technologies"
+        "postdoc"
       ],
-      "status": "open",
-      "source": "api",
-      "added": "2026-11-13"
+      "status": "closed",
+      "source": "agent",
+      "added": "2026-11-16",
+      "notes": "Call page: application period starts 16 Oct 2026; last day 17 Nov 2026 (13:00 shown)."
     },
     {
-      "id": "HORIZON-JU-EUROHPC-2026-QTI-13-01",
-      "title": "Quantum-Testing Infrastructure for Quantum Technologies",
-      "funder": "European Commission",
-      "region": "EU",
-      "programme": "Horizon Europe, Joint Undertakings",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-QTI-13-01",
-      "opens": "2026-08-13",
-      "deadline": "2026-11-17",
+      "id": "kaw-2026-wallenberg-foundations-ai-acceleration-grant",
+      "title": "Wallenberg Foundations AI Acceleration Grant",
+      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
+      "region": "SE",
+      "programme": "AI Acceleration Grant",
+      "url": "https://kaw.wallenberg.org/utlysningar/wallenberg-foundations-ai-acceleration-grant",
+      "opens": "2026-11-20",
+      "deadline": "2026-12-20",
       "budget": "",
       "topics": [
-        "JU",
-        "Quantum-Testing Infrastructure for Quantum Technologies"
+        "AI"
       ],
       "status": "open",
-      "source": "api",
-      "added": "2026-11-13"
+      "source": "agent",
+      "added": "2026-11-16",
+      "notes": "Opening date shown as 20 November; year taken from the 20 Dec 2026 deadline on the same page."
     },
     {
-      "id": "HORIZON-JU-EUROHPC-2026-SPT-10-01",
-      "title": "Superconducting Platform Technologies",
-      "funder": "European Commission",
-      "region": "EU",
-      "programme": "Horizon Europe, Joint Undertakings",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-SPT-10-01",
-      "opens": "2026-08-13",
-      "deadline": "2026-11-17",
+      "id": "kaw-2027-proof-of-concept-life-science",
+      "title": "Proof of Concept-anslag inom Life Science",
+      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
+      "region": "SE",
+      "programme": "Proof of Concept",
+      "url": "https://kaw.wallenberg.org/utlysningar/proof-concept-anslag-inom-life-science",
+      "opens": "2027-01-07",
+      "deadline": "2027-02-05",
       "budget": "",
       "topics": [
-        "JU",
-        "Superconducting Platform Technologies"
+        "life science",
+        "proof of concept"
       ],
-      "status": "open",
-      "source": "api",
-      "added": "2026-11-13"
+      "status": "upcoming",
+      "source": "agent",
+      "added": "2026-11-16",
+      "notes": ""
     },
     {
-      "id": "HORIZON-JU-EUROHPC-2026-TIPT-09-01",
-      "title": "Trapped-Ion Platform Technologies",
-      "funder": "European Commission",
-      "region": "EU",
-      "programme": "Horizon Europe, Joint Undertakings",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-TIPT-09-01",
-      "opens": "2026-08-13",
-      "deadline": "2026-11-17",
+      "id": "kaw-2027-proof-of-concept-ai-quantum-ict",
+      "title": "Proof of Concept-anslag inom AI, kvantteknik eller IKT",
+      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
+      "region": "SE",
+      "programme": "Proof of Concept",
+      "url": "https://kaw.wallenberg.org/utlysningar/proof-concept-anslag-inom-ai-kvantteknik-eller-ikt",
+      "opens": "2027-01-15",
+      "deadline": "2027-02-12",
       "budget": "",
       "topics": [
-        "JU",
-        "Trapped-Ion Platform Technologies"
+        "AI",
+        "quantum",
+        "ICT",
+        "proof of concept"
       ],
-      "status": "open",
-      "source": "api",
-      "added": "2026-11-13"
+      "status": "upcoming",
+      "source": "agent",
+      "added": "2026-11-16",
+      "notes": ""
     },
     {
-      "id": "HORIZON-MSCA-2026-DN-01-01",
-      "title": "MSCA Doctoral Networks 2026",
-      "funder": "European Commission",
-      "region": "EU",
-      "programme": "Horizon Europe, Marie Skłodowska-Curie Actions",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2026-DN-01-01",
-      "opens": "2026-05-28",
-      "deadline": "2026-11-24",
+      "id": "kaw-2028-forskningsprojekt-hog-vetenskaplig-potential",
+      "title": "2028: Forskningsprojekt av hög vetenskaplig potential",
+      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
+      "region": "SE",
+      "programme": "Research projects",
+      "url": "https://kaw.wallenberg.org/utlysningar/2028-forskningsprojekt-av-hog-vetenskaplig-potential",
+      "opens": "2028-01-10",
+      "deadline": "2028-02-04",
       "budget": "",
       "topics": [
-        "MSCA",
-        "MSCA Doctoral Networks 2026"
+        "research projects"
       ],
-      "status": "open",
-      "source": "api",
-      "added": "2026-11-13"
+      "status": "upcoming",
+      "source": "agent",
+      "added": "2026-11-16",
+      "notes": ""
     },
     {
-      "id": "HORIZON-RAISE-2026-01-03",
-      "title": "RAISE Doctoral Networks for AI in Science (RAISE pilot)",
-      "funder": "European Commission",
-      "region": "EU",
-      "programme": "Horizon Europe",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-RAISE-2026-01-03",
-      "opens": "2026-05-28",
-      "deadline": "2026-11-24",
+      "id": "kaw-2028-wallenberg-academy-fellows-extension-nomination",
+      "title": "2028: Nominering till Wallenberg Academy Fellows förlängning",
+      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
+      "region": "SE",
+      "programme": "Wallenberg Academy Fellows",
+      "url": "https://kaw.wallenberg.org/utlysningar/2028-nominering-till-wallenberg-academy-fellows-forlangning",
+      "opens": "2028-01-17",
+      "deadline": "2028-02-07",
       "budget": "",
       "topics": [
-        "RAISE",
-        "RAISE Doctoral Networks for AI in Science"
+        "nomination",
+        "Wallenberg Academy Fellows"
       ],
-      "status": "open",
-      "source": "api",
-      "added": "2026-11-13"
+      "status": "upcoming",
+      "source": "agent",
+      "added": "2026-11-16",
+      "notes": "Nomination by Swedish host organisations."
     },
     {
-      "id": "HORIZON-CL6-2026-04-GOVERNANCE-01",
-      "title": "Additional activities for the European Partnership of Agriculture of Data",
-      "funder": "European Commission",
-      "region": "EU",
-      "programme": "Horizon Europe, Cluster 6: Food, Bioeconomy, Natural Resources, Agriculture and Environment",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-04-GOVERNANCE-01",
-      "opens": "2026-08-25",
-      "deadline": "2026-11-26",
+      "id": "kaw-2028-wallenberg-academy-fellows-nomination",
+      "title": "2028: Nominering till Wallenberg Academy Fellows",
+      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
+      "region": "SE",
+      "programme": "Wallenberg Academy Fellows",
+      "url": "https://kaw.wallenberg.org/utlysningar/2028-nominering-till-wallenberg-academy-fellows",
+      "opens": "2028-08-14",
+      "deadline": "2028-09-15",
       "budget": "",
       "topics": [
-        "CL6",
-        "Call 04 - single stage (2026)"
+        "nomination",
+        "Wallenberg Academy Fellows"
       ],
-      "status": "open",
-      "source": "api",
-      "added": "2026-11-13"
+      "status": "upcoming",
+      "source": "agent",
+      "added": "2026-11-16",
+      "notes": "Nomination by Swedish host organisations."
+    },
+    {
+      "id": "kaw-2030-wallenberg-scholars-nomination",
+      "title": "2030: Nominering till Wallenberg Scholars",
+      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
+      "region": "SE",
+      "programme": "Wallenberg Scholars",
+      "url": "https://kaw.wallenberg.org/utlysningar/2030-nominering-till-wallenberg-scholars",
+      "opens": "2030-01-14",
+      "deadline": "2030-02-14",
+      "budget": "",
+      "topics": [
+        "nomination",
+        "Wallenberg Scholars"
+      ],
+      "status": "upcoming",
+      "source": "agent",
+      "added": "2026-11-16",
+      "notes": "Nomination by Swedish host organisations."
     },
     {
       "id": "DIGITAL-JU-CHIPS-2026-AI-GFP",
@@ -2055,6 +2137,204 @@
       "notes": "Later cut-offs: 2027-09-16; two-stage"
     },
     {
+      "id": "EU4H-2027-SANTE-01-PJ-01",
+      "title": "Call for proposals to support action for addressing health inequalities in people with intellectual and developmental disabilities across the EU, focusing on cardiovascular health (DG SANTE) - DP-g-26-09",
+      "funder": "European Commission",
+      "region": "EU",
+      "programme": "EU4Health",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-01",
+      "opens": "2026-11-26",
+      "deadline": "2027-02-24",
+      "budget": "",
+      "topics": [
+        "2027",
+        "EU4H SANTE Open Calls WP2026 first wave"
+      ],
+      "status": "open",
+      "source": "api",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "EU4H-2027-SANTE-01-PJ-02",
+      "title": "Call for proposals to address the broader impacts of social media on health and well-being, focusing on the mental health of children and young people (DG SANTE) - DP-g-26-10",
+      "funder": "European Commission",
+      "region": "EU",
+      "programme": "EU4Health",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-02",
+      "opens": "2026-11-26",
+      "deadline": "2027-02-24",
+      "budget": "",
+      "topics": [
+        "2027",
+        "EU4H SANTE Open Calls WP2026 first wave"
+      ],
+      "status": "open",
+      "source": "api",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "EU4H-2027-SANTE-01-PJ-03",
+      "title": "Call for proposals to support dissemination and evaluating the awareness level of the 5th edition of the European Code Against Cancer (DG SANTE) - CR/CV&NCD-g-26-13",
+      "funder": "European Commission",
+      "region": "EU",
+      "programme": "EU4Health",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-03",
+      "opens": "2026-11-26",
+      "deadline": "2027-02-24",
+      "budget": "",
+      "topics": [
+        "2027",
+        "EU4H SANTE Open Calls WP2026 first wave"
+      ],
+      "status": "open",
+      "source": "api",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "EU4H-2027-SANTE-01-PJ-04",
+      "title": "Call for proposals to support the continued implementation and sustainability of the inter-specialty cancer training programme (DG SANTE) - CR/CV&NCD-g-26-14",
+      "funder": "European Commission",
+      "region": "EU",
+      "programme": "EU4Health",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-04",
+      "opens": "2026-11-26",
+      "deadline": "2027-02-24",
+      "budget": "",
+      "topics": [
+        "2027",
+        "EU4H SANTE Open Calls WP2026 first wave"
+      ],
+      "status": "open",
+      "source": "api",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "EU4H-2027-SANTE-01-PJ-05",
+      "title": "Call for proposals to support an EU flagship programme on cardiovascular diseases: a multidisciplinary and patient-centred approach to prevention, early detection, treatment and care (DG SANTE) - CR/CV&NCD-g-26-15",
+      "funder": "European Commission",
+      "region": "EU",
+      "programme": "EU4Health",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-05",
+      "opens": "2026-11-26",
+      "deadline": "2027-02-24",
+      "budget": "",
+      "topics": [
+        "2027",
+        "EU4H SANTE Open Calls WP2026 first wave"
+      ],
+      "status": "open",
+      "source": "api",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "EU4H-2027-SANTE-01-PJ-06",
+      "title": "Call for proposals to facilitate the use of emerging AI tools in primary care and the required health workforce skills (DG SANTE) - HS-g-26-16",
+      "funder": "European Commission",
+      "region": "EU",
+      "programme": "EU4Health",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-06",
+      "opens": "2026-11-26",
+      "deadline": "2027-02-24",
+      "budget": "",
+      "topics": [
+        "2027",
+        "EU4H SANTE Open Calls WP2026 first wave"
+      ],
+      "status": "open",
+      "source": "api",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "EU4H-2027-SANTE-01-PJ-07",
+      "title": "Call for proposals for European Health Data Space Readiness Package for secondary use of health data (DG SANTE) - DI-g-26-23",
+      "funder": "European Commission",
+      "region": "EU",
+      "programme": "EU4Health",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-07",
+      "opens": "2026-11-26",
+      "deadline": "2027-02-24",
+      "budget": "",
+      "topics": [
+        "2027",
+        "EU4H SANTE Open Calls WP2026 first wave"
+      ],
+      "status": "open",
+      "source": "api",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "EU4H-2027-SANTE-01-PJ-08",
+      "title": "Call for proposals for Artificial Intelligence for smart European Health Data Space compliance support (DG SANTE) - DI-g-26-24",
+      "funder": "European Commission",
+      "region": "EU",
+      "programme": "EU4Health",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-08",
+      "opens": "2026-11-26",
+      "deadline": "2027-02-24",
+      "budget": "",
+      "topics": [
+        "2027",
+        "EU4H SANTE Open Calls WP2026 first wave"
+      ],
+      "status": "open",
+      "source": "api",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "EU4H-2027-SANTE-01-PJ-09",
+      "title": "Call for proposals for advancing Artificial Intelligence in healthcare through local performance assessment (DG SANTE) - DI-g-26-25",
+      "funder": "European Commission",
+      "region": "EU",
+      "programme": "EU4Health",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-09",
+      "opens": "2026-11-26",
+      "deadline": "2027-02-24",
+      "budget": "",
+      "topics": [
+        "2027",
+        "EU4H SANTE Open Calls WP2026 first wave"
+      ],
+      "status": "open",
+      "source": "api",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "EU4H-2027-SANTE-01-PJ-10",
+      "title": "Call for proposals for designing the ecosystem for multimodal Artificial Intelligence driven prevention and early detection of neurodegenerative diseases (DG SANTE) - DI-g-26-26",
+      "funder": "European Commission",
+      "region": "EU",
+      "programme": "EU4Health",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-10",
+      "opens": "2026-11-26",
+      "deadline": "2027-02-24",
+      "budget": "",
+      "topics": [
+        "2027",
+        "EU4H SANTE Open Calls WP2026 first wave"
+      ],
+      "status": "open",
+      "source": "api",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "EU4H-2027-SANTE-01-PJ-11",
+      "title": "Call for proposals to contribute to the organisation of conferences (DG SANTE) - OA-g-26-27",
+      "funder": "European Commission",
+      "region": "EU",
+      "programme": "EU4Health",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-11",
+      "opens": "2026-11-26",
+      "deadline": "2027-02-24",
+      "budget": "",
+      "topics": [
+        "2027",
+        "EU4H SANTE Open Calls WP2026 first wave"
+      ],
+      "status": "open",
+      "source": "api",
+      "added": "2026-11-30"
+    },
+    {
       "id": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
       "title": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
       "funder": "European Commission",
@@ -2068,10 +2348,28 @@
         "EIC",
         "EIC PATHFINDER 2027"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13",
       "notes": "Later cut-offs: 2027-09-16; two-stage"
+    },
+    {
+      "id": "LIFE-2027-CET-ENERCOMFACILITY",
+      "title": "European Energy Communities Facility",
+      "funder": "European Commission",
+      "region": "EU",
+      "programme": "LIFE",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/LIFE-2027-CET-ENERCOMFACILITY",
+      "opens": "2026-12-01",
+      "deadline": "2027-03-02",
+      "budget": "",
+      "topics": [
+        "2027",
+        "European Energy Communities Facility"
+      ],
+      "status": "upcoming",
+      "source": "api",
+      "added": "2026-11-30"
     },
     {
       "id": "HORIZON-BRIDGING-2027-05-01",
@@ -2105,7 +2403,7 @@
         "CL5",
         "CLIMATE"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2123,7 +2421,7 @@
         "CL5",
         "CLIMATE"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2141,7 +2439,7 @@
         "CL5",
         "CLIMATE"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2159,7 +2457,7 @@
         "CL5",
         "CLIMATE"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2177,7 +2475,7 @@
         "CL5",
         "CLIMATE"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2195,7 +2493,7 @@
         "CL5",
         "CLIMATE"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2213,7 +2511,7 @@
         "CL5",
         "CLIMATE"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2412,7 +2710,7 @@
         "CL4",
         "DIGITAL"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2430,7 +2728,7 @@
         "CL4",
         "DIGITAL"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2448,7 +2746,7 @@
         "CL4",
         "DIGITAL"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2466,7 +2764,7 @@
         "CL4",
         "DIGITAL"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2484,7 +2782,7 @@
         "CL4",
         "DIGITAL"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2502,7 +2800,7 @@
         "CL4",
         "DIGITAL"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2520,7 +2818,7 @@
         "CL4",
         "DIGITAL"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2538,7 +2836,7 @@
         "CL4",
         "DIGITAL"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2556,7 +2854,7 @@
         "CL4",
         "DIGITAL"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2574,7 +2872,7 @@
         "CL4",
         "DIGITAL"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2592,7 +2890,7 @@
         "CL4",
         "DIGITAL"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2610,7 +2908,7 @@
         "CL4",
         "DIGITAL"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -2793,6 +3091,24 @@
       "status": "upcoming",
       "source": "api",
       "added": "2026-11-13"
+    },
+    {
+      "id": "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+      "title": "Design Ecosystem and Enabling Quantum Design Tools Innovation",
+      "funder": "European Commission",
+      "region": "EU",
+      "programme": "Horizon Europe, Joint Undertakings",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+      "opens": "2026-12-01",
+      "deadline": "2027-03-31",
+      "budget": "",
+      "topics": [
+        "JU",
+        "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA"
+      ],
+      "status": "upcoming",
+      "source": "api",
+      "added": "2026-11-30"
     },
     {
       "id": "HORIZON-MSCA-2027-COFUND-01-01",
@@ -6244,7 +6560,7 @@
         "EIC",
         "EIC STEP Scale Up"
       ],
-      "status": "upcoming",
+      "status": "open",
       "source": "api",
       "added": "2026-11-13"
     },
@@ -6627,248 +6943,76 @@
       "added": "2026-11-13"
     },
     {
-      "id": "energimyndigheten-2026-driving-urban-transitions-5",
-      "title": "Driving urban transitions: hållbar urban omställning inom europeiskt partnerskap",
-      "funder": "Energimyndigheten",
+      "id": "rj-2027-flexit",
+      "title": "RJ Flexit 2027",
+      "funder": "Riksbankens Jubileumsfond",
       "region": "SE",
-      "programme": "Driving Urban Transitions partnership, call 5 (Horizon Europe co-funded)",
-      "url": "https://www.energimyndigheten.se/utlysningar/driving-urban-transitions-hallbar-urban-omstallning-inom-europeiskt-partnerskap/",
-      "opens": "2026-09-01",
-      "deadline": "2026-11-17",
-      "budget": "Cirka 53 miljoner kronor (total)",
-      "topics": [
-        "urban transitions",
-        "sustainability"
-      ],
-      "status": "open",
-      "source": "agent",
-      "added": "2026-11-16",
-      "notes": "Step 1 deadline 17 Nov 2026 13:00 CET; full application due 15 Apr 2027 13:00 CET. Requires at least 3 partners from 3 countries."
-    },
-    {
-      "id": "energimyndigheten-2026-effektiv-energianvandning-bebyggelsen",
-      "title": "Effektiv energianvändning i bebyggelsen för ett hållbart energisystem",
-      "funder": "Energimyndigheten",
-      "region": "SE",
-      "programme": "Energy research and innovation",
-      "url": "https://www.energimyndigheten.se/utlysningar/effektiv-energianvandning-i-bebyggelsen-for-ett-hallbart-energisystem/",
-      "opens": "",
-      "deadline": "2026-11-18",
-      "budget": "Cirka 100 miljoner kronor",
-      "topics": [
-        "energy efficiency",
-        "buildings"
-      ],
-      "status": "open",
-      "source": "agent",
-      "added": "2026-11-16",
-      "notes": "Opening date not on the call page. Deadline 18 Nov 2026 23:59. Companies, public bodies, universities and research institutes may apply."
-    },
-    {
-      "id": "energimyndigheten-2026-forestpathways",
-      "title": "FORESTPathways – internationell utlysning för skogssektorn",
-      "funder": "Energimyndigheten",
-      "region": "SE",
-      "programme": "FORESTPathways (joint international call, with Formas and Vinnova)",
-      "url": "https://www.energimyndigheten.se/utlysningar/forestpathways--internationell-utlysning-for-skogssektorn/",
-      "opens": "",
-      "deadline": "2026-12-02",
-      "budget": "5,2 miljoner euro combined; Swedish applicants up to 300 000 EUR (400 000 EUR if Swedish-coordinated)",
-      "topics": [
-        "forest sector",
-        "international research"
-      ],
-      "status": "open",
-      "source": "agent",
-      "added": "2026-11-16",
-      "notes": "Call page says the first call opens in autumn 2026 (no exact date). Deadline 2 Dec 2026 13:00. Needs at least 3 partners from 3 countries."
-    },
-    {
-      "id": "kaw-2026-wallenberg-ntu-postdoctoral-fellowships",
-      "title": "The Wallenberg Foundation Postdoctoral Fellowships at Nanyang Technological University Singapore",
-      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
-      "region": "SE",
-      "programme": "Postdoctoral fellowships abroad",
-      "url": "https://kaw.wallenberg.org/utlysningar/wallenberg-foundation-postdoctoral-fellowships-nanyang-technological-university",
-      "opens": "2026-10-16",
-      "deadline": "2026-11-17",
+      "programme": "RJ Flexit",
+      "url": "https://www.rj.se/utlysningar/rj-flexit-2027/",
+      "opens": "2027-02-15",
+      "deadline": "2027-04-15",
       "budget": "",
       "topics": [
-        "postdoc"
-      ],
-      "status": "open",
-      "source": "agent",
-      "added": "2026-11-16",
-      "notes": "Call page: application period starts 16 Oct 2026; last day 17 Nov 2026 (13:00 shown)."
-    },
-    {
-      "id": "kaw-2026-wallenberg-mit-broad-postdoctoral-scholarship",
-      "title": "The Wallenberg Foundation Scholarship Program for Postdoctoral studies at Massachusetts Institute of Technology and Broad Institute",
-      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
-      "region": "SE",
-      "programme": "Postdoctoral scholarships abroad",
-      "url": "https://kaw.wallenberg.org/utlysningar/wallenberg-foundation-scholarship-program-postdoctoral-studies-massachusetts-institute",
-      "opens": "2026-10-16",
-      "deadline": "2026-11-17",
-      "budget": "",
-      "topics": [
-        "postdoc"
-      ],
-      "status": "open",
-      "source": "agent",
-      "added": "2026-11-16",
-      "notes": "Call page: application period starts 16 Oct 2026; last day 17 Nov 2026 (13:00 shown)."
-    },
-    {
-      "id": "kaw-2026-wallenberg-bienenstock-stanford-postdoctoral",
-      "title": "The Wallenberg – Bienenstock Postdoctoral Fellowship Program at Stanford, USA",
-      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
-      "region": "SE",
-      "programme": "Postdoctoral fellowships abroad",
-      "url": "https://kaw.wallenberg.org/utlysningar/wallenberg-bienenstock-postdoctoral-fellowship-program-stanford-usa",
-      "opens": "2026-10-16",
-      "deadline": "2026-11-17",
-      "budget": "",
-      "topics": [
-        "postdoc"
-      ],
-      "status": "open",
-      "source": "agent",
-      "added": "2026-11-16",
-      "notes": "Call page: application period starts 16 Oct 2026; last day 17 Nov 2026 (13:00 shown)."
-    },
-    {
-      "id": "kaw-2026-wallenberg-foundations-ai-acceleration-grant",
-      "title": "Wallenberg Foundations AI Acceleration Grant",
-      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
-      "region": "SE",
-      "programme": "AI Acceleration Grant",
-      "url": "https://kaw.wallenberg.org/utlysningar/wallenberg-foundations-ai-acceleration-grant",
-      "opens": "2026-11-20",
-      "deadline": "2026-12-20",
-      "budget": "",
-      "topics": [
-        "AI"
+        "humanities and social sciences"
       ],
       "status": "upcoming",
       "source": "agent",
-      "added": "2026-11-16",
-      "notes": "Opening date shown as 20 November; year taken from the 20 Dec 2026 deadline on the same page."
+      "added": "2026-12-01",
+      "notes": "Dates from the call page (applications open 15 Feb 2027 09:00, close 15 Apr 2027 15:00). Year 2027 from the call title."
     },
     {
-      "id": "kaw-2027-proof-of-concept-life-science",
-      "title": "Proof of Concept-anslag inom Life Science",
-      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
+      "id": "rj-2027-program",
+      "title": "RJ Program 2027",
+      "funder": "Riksbankens Jubileumsfond",
       "region": "SE",
-      "programme": "Proof of Concept",
-      "url": "https://kaw.wallenberg.org/utlysningar/proof-concept-anslag-inom-life-science",
+      "programme": "RJ Program",
+      "url": "https://www.rj.se/utlysningar/rj-program-2027/",
       "opens": "2027-01-07",
-      "deadline": "2027-02-05",
+      "deadline": "2027-01-26",
       "budget": "",
       "topics": [
-        "life science",
-        "proof of concept"
+        "humanities and social sciences"
       ],
       "status": "upcoming",
       "source": "agent",
-      "added": "2026-11-16",
-      "notes": ""
+      "added": "2026-12-01",
+      "notes": "Dates from the call page (applications open 7 Jan 2027 09:00, close 26 Jan 2027 15:00). Year 2027 from the call title; the page gives no year for the dates. Programme starts 2028."
     },
     {
-      "id": "kaw-2027-proof-of-concept-ai-quantum-ict",
-      "title": "Proof of Concept-anslag inom AI, kvantteknik eller IKT",
-      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
+      "id": "rj-2027-sabbatical",
+      "title": "RJ Sabbatical 2027",
+      "funder": "Riksbankens Jubileumsfond",
       "region": "SE",
-      "programme": "Proof of Concept",
-      "url": "https://kaw.wallenberg.org/utlysningar/proof-concept-anslag-inom-ai-kvantteknik-eller-ikt",
-      "opens": "2027-01-15",
-      "deadline": "2027-02-12",
+      "programme": "RJ Sabbatical",
+      "url": "https://www.rj.se/utlysningar/rj-sabbatical-2007/",
+      "opens": "2027-03-22",
+      "deadline": "2027-04-13",
       "budget": "",
       "topics": [
-        "AI",
-        "quantum",
-        "ICT",
-        "proof of concept"
+        "humanities and social sciences"
       ],
       "status": "upcoming",
       "source": "agent",
-      "added": "2026-11-16",
-      "notes": ""
+      "added": "2026-12-01",
+      "notes": "Dates from the call page (applications open 22 Mar 2027 09:00, close 13 Apr 2027 15:00). Year 2027 from the call title; the page gives no year for the dates. The URL slug says 2007 but the page is the 2027 call."
     },
     {
-      "id": "kaw-2028-forskningsprojekt-hog-vetenskaplig-potential",
-      "title": "2028: Forskningsprojekt av hög vetenskaplig potential",
+      "id": "kaw-2027-proof-of-concept-materialvetenskap",
+      "title": "Proof of Concept inom materialvetenskap",
       "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
       "region": "SE",
-      "programme": "Research projects",
-      "url": "https://kaw.wallenberg.org/utlysningar/2028-forskningsprojekt-av-hog-vetenskaplig-potential",
-      "opens": "2028-01-10",
-      "deadline": "2028-02-04",
+      "programme": "Proof of Concept (materials science)",
+      "url": "https://kaw.wallenberg.org/utlysningar/proof-concept-inom-materialvetenskap",
+      "opens": "2027-09-01",
+      "deadline": "2027-10-15",
       "budget": "",
       "topics": [
-        "research projects"
+        "materials science"
       ],
       "status": "upcoming",
       "source": "agent",
-      "added": "2026-11-16",
-      "notes": ""
-    },
-    {
-      "id": "kaw-2028-wallenberg-academy-fellows-extension-nomination",
-      "title": "2028: Nominering till Wallenberg Academy Fellows förlängning",
-      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
-      "region": "SE",
-      "programme": "Wallenberg Academy Fellows",
-      "url": "https://kaw.wallenberg.org/utlysningar/2028-nominering-till-wallenberg-academy-fellows-forlangning",
-      "opens": "2028-01-17",
-      "deadline": "2028-02-07",
-      "budget": "",
-      "topics": [
-        "nomination",
-        "Wallenberg Academy Fellows"
-      ],
-      "status": "upcoming",
-      "source": "agent",
-      "added": "2026-11-16",
-      "notes": "Nomination by Swedish host organisations."
-    },
-    {
-      "id": "kaw-2028-wallenberg-academy-fellows-nomination",
-      "title": "2028: Nominering till Wallenberg Academy Fellows",
-      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
-      "region": "SE",
-      "programme": "Wallenberg Academy Fellows",
-      "url": "https://kaw.wallenberg.org/utlysningar/2028-nominering-till-wallenberg-academy-fellows",
-      "opens": "2028-08-14",
-      "deadline": "2028-09-15",
-      "budget": "",
-      "topics": [
-        "nomination",
-        "Wallenberg Academy Fellows"
-      ],
-      "status": "upcoming",
-      "source": "agent",
-      "added": "2026-11-16",
-      "notes": "Nomination by Swedish host organisations."
-    },
-    {
-      "id": "kaw-2030-wallenberg-scholars-nomination",
-      "title": "2030: Nominering till Wallenberg Scholars",
-      "funder": "Knut och Alice Wallenbergs Stiftelse (KAW)",
-      "region": "SE",
-      "programme": "Wallenberg Scholars",
-      "url": "https://kaw.wallenberg.org/utlysningar/2030-nominering-till-wallenberg-scholars",
-      "opens": "2030-01-14",
-      "deadline": "2030-02-14",
-      "budget": "",
-      "topics": [
-        "nomination",
-        "Wallenberg Scholars"
-      ],
-      "status": "upcoming",
-      "source": "agent",
-      "added": "2026-11-16",
-      "notes": "Nomination by Swedish host organisations."
+      "added": "2026-12-01",
+      "notes": "Dates from the call page (applications open 1 Sep 2027, close 15 Oct 2027 13:00)."
     }
   ]
 }

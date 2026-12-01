@@ -12,7 +12,7 @@ sources:
   - name: Vinnova
     region: SE
     listing: https://www.vinnova.se/sok-finansiering/
-    notes: Pages /sok-finansiering/ and /sok-finansiering/hitta-finansiering/ have no call list in their text (checked 2026-11-16). Calls are found on individual pages.
+    notes: Pages /sok-finansiering/ and /sok-finansiering/hitta-finansiering/ have no call list in their text (checked 2026-11-16 and 2026-12-01; the second returned HTTP 503 once). Calls are found on individual pages.
     verify: true
   - name: Formas
     region: SE
@@ -49,8 +49,8 @@ sources:
   - name: Riksbankens Jubileumsfond (RJ)
     region: SE
     listing: https://www.rj.se/
-    notes: No call list found in the page content (probably loaded by JavaScript). /utlysningar/ also returned nothing.
-    verify: true
+    notes: Front page has an Utlysningar section listing RJ calls (checked 2026-12-01). Dates are on each call page, not on the list. Full list at /utlysningar/ returned nothing on 2026-11-16.
+    verify: false
   - name: KK-stiftelsen
     region: SE
     listing: https://www.kks.se/finansiering/
@@ -59,7 +59,7 @@ sources:
   - name: Mistra
     region: SE
     listing: https://mistra.org/utlysningarna/
-    notes: Calls list. Only completed calls on this page, so nothing open.
+    notes: Calls list. Only completed calls on this page, so nothing open (checked 2026-12-01).
     verify: false
   - name: WASP
     region: SE
@@ -82,12 +82,12 @@ sources:
   - name: European Innovation Council (EIC)
     region: EU
     listing: https://eic.ec.europa.eu/
-    notes: Front page has no call content in static HTML. EIC topics are in the EU portal (source api).
+    notes: Front page has no call content in static HTML (checked 2026-12-01, only a language selector). EIC topics are in the EU portal (source api).
     verify: true
   - name: Eureka / Eurostars
     region: EU
     listing: https://www.eurekanetwork.org/
-    notes: Returned 403 to the agent's fetch tool. Checked by web search only: no open Eurostars call found on 2026-11-13.
+    notes: Returned 403 to the agent's fetch tool (again on 2026-12-01). Checked by web search only, on 2026-11-13, when no open Eurostars call was found.
     verify: true
   - name: COST Actions
     region: EU
